@@ -1,6 +1,6 @@
 # INNOVA Sulfato de cobre
 
-App para el celular con el precio por kilo del sulfato de cobre de INNOVA (no incluye flete), una calculadora para el pedido, el mercado y los futuros del cobre, las noticias más importantes del sulfato de cobre y del cobre, y sus principales usos.
+App para el celular con el precio por kilo del sulfato de cobre de INNOVA (más IVA, no incluye flete), una calculadora para el pedido, el mercado y los futuros del cobre, las noticias más importantes del sulfato de cobre y del cobre, y sus principales usos.
 
 ## Cómo instalarla
 
